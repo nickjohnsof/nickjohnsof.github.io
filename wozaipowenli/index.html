@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我在po文里当npc靳尧_靳尧NPC角色设定_我在po文里当npc剧情解析</title>
+<meta name="description" content="我在po文里当npc靳尧专题站，完整收录靳尧的角色设定、身份背景、关键剧情节点与名场面解析，并提供读者筛选、点赞收藏与问答互动，了解这个NPC的完整故事线。">
+<meta name="keywords" content="我在po文里当npc,靳尧,NPC角色,角色设定,剧情解析">
+<link rel="canonical" href="https://www.jinyao-npc.example/">
+<meta property="og:title" content="我在po文里当npc靳尧">
+<meta property="og:description" content="靳尧——我在po文里当npc中最令人难忘的NPC角色，这里记录他的身份、台词与命运走向。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我在po文里当npc靳尧",
+  "alternateName": "靳尧NPC角色档案站",
+  "url": "https://www.jinyao-npc.example/",
+  "description": "我在po文里当npc靳尧角色设定与剧情解析专题，涵盖靳尧身份背景、关键剧情、名场面对话与读者互动区。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jinyao-npc.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "靳尧在《我在po文里当npc》里是什么身份？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "靳尧是贯穿主线的高频NPC，表面是剧情引导者，实际承担了推动主角团转折与世界观补全的功能性角色。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么靳尧被称为最有存在感的NPC？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因为他的台词密度、出场时机与选择分支设计极高，玩家在一周目就会记住他，并在二周目重新理解他。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#3b4fa8;
+  --brand-2:#5b6fd6;
+  --accent:#e0803c;
+  --ink:#1c2033;
+  --ink-2:#454b66;
+  --line:#dfe3f0;
+  --bg:#f5f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,32,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1140px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+.nav-links{
+  display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;
+}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.92rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{
+  background:#eef1fb;color:var(--brand);text-decoration:none;
+  outline:none;
+}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#2c3a86 0%,#3b4fa8 45%,#5b6fd6 100%);
+  color:#fff;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(224,128,60,.34),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1140px;margin:0 auto;padding:clamp(2.4rem,7vw,5rem) 1.1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  margin-bottom:.5em;letter-spacing:.01em;
+}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{color:rgba(255,255,255,.9);font-size:clamp(1rem,1.6vw,1.12rem);max-width:38em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;font-weight:700}
+.btn-primary:hover{background:#c96f2e;transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 20px rgba(224,128,60,.36)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:rgba(255,255,255,.82);margin-top:.7rem}
+
+/* layout */
+.container{max-width:1140px;margin:0 auto;padding:clamp(2rem,5vw,3.4rem) 1.1rem}
+.section-head{
+  display:flex;align-items:flex-end;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem;
+}
+.section-head .tag{
+  font-size:.75rem;letter-spacing:.14em;color:var(--accent);font-weight:700;
+  text-transform:uppercase;
+}
+.section-head h2{margin:0}
+.section-head p{margin:0;flex:1 1 260px;font-size:.94rem}
+
+/* grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6cdf0}
+.card h3{margin-top:.2rem}
+.card .meta{font-size:.8rem;color:#8b90ab;letter-spacing:.04em}
+.card .num{
+  font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.85;
+}
+
+/* filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.4rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;background:#fbfcff;
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.chip{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.45rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus{outline:2px solid var(--brand-2);outline-offset:2px}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.85rem;color:#8b90ab;margin-left:auto}
+.empty-note{display:none;padding:2rem;text-align:center;color:#8b90ab;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* scene list */
+.scene{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.scene .badge{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.1em;
+  background:#eef1fb;color:var(--brand);border-radius:999px;padding:.22rem .7rem;margin-bottom:.6rem;
+}
+.scene-actions{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:auto;padding-top:1rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.4rem .8rem;border-radius:999px;font-size:.83rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f5ff}
+.act:focus{outline:2px solid var(--brand-2);outline-offset:2px}
+.act.liked{background:#fdeee2;border-color:var(--accent);color:#b8621f}
+.act.saved{background:#e9ecfb;border-color:var(--brand);color:var(--brand)}
+
+/* profile */
+.profile{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:1.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;
+}
+.profile img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.stat-row{display:flex;flex-wrap:wrap;gap:1.4rem;margin:1.2rem 0}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:#8b90ab}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:.55rem;top:.5rem;bottom:.5rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px #e6eaf9;
+}
+.timeline b{display:block;color:var(--ink)}
+.timeline p{margin:.2em 0 0;font-size:.94rem}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q:focus{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .arrow{color:var(--brand);transition:transform .2s;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem}
+.faq-a p{font-size:.94rem;margin:0}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,24,40,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(20,24,40,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal .close{
+  float:right;border:0;background:#f1f3fb;border-radius:8px;width:2rem;height:2rem;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal .close:hover{background:#e3e7f7}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;
+  font-family:inherit;font-size:.94rem;resize:vertical;min-height:6rem;
+}
+.modal textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+
+/* footer */
+.site-footer{
+  background:#1e2340;color:#c8cde6;padding:2.6rem 1.1rem 1.6rem;margin-top:1rem;
+}
+.footer-inner{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer a{color:#c8cde6}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.site-footer li{margin-bottom:.4rem}
+.copyright{
+  max-width:1140px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.83rem;color:#8f96b8;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:100;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:2.9rem;height:2.9rem;font-size:1.05rem;cursor:pointer;display:none;
+  box-shadow:0 8px 22px rgba(59,79,168,.4);
+}
+.back-top.show{display:block}
+.back-top:focus{outline:2px solid var(--accent);outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.1rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .profile{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .toolbar{padding:.7rem .8rem}
+  .result-tip{margin-left:0;flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>我在po文里当npc靳尧</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">导航 ▾</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">角色概览</a></li>
+      <li><a href="#scenes">名场面</a></li>
+      <li><a href="#profile">角色档案</a></li>
+      <li><a href="#timeline">故事线</a></li>
+      <li><a href="#notes">剧情解析</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="kicker">NPC 角色专题 · 世界观补全</span>
+      <h1>我在po文里当npc靳尧</h1>
+      <p class="lead">靳尧不是主角，却总在剧情要拐弯的地方出现。他递出线索、留下半句话、又在关键时刻做出令人意外的选择。本专题以《我在po文里当npc》为线索，系统整理靳尧的角色设定、身份背景、出场节点与争议段落，帮助新老读者在一周目与二周目之间，看清一个NPC如何撑起整条暗线。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#scenes">查看名场面</a>
+        <a class="btn btn-ghost" href="#profile">打开角色档案</a>
+        <a class="btn btn-ghost" href="#faq">常见问答</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="靳尧在《我在po文里当npc》夜色场景中的NPC剪影" loading="eager" width="900" height="675">
+      <figcaption>靳尧出场常伴随深夜与路口，这种稳定的视觉符号强化了NPC的提示功能。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main>
+
+<section class="container" id="intro">
+  <div class="section-head">
+    <div>
+      <div class="tag">Overview</div>
+      <h2>靳尧是谁：一个被低估的功能性角色</h2>
+    </div>
+    <p>在《我在po文里当npc》的叙述结构里，靳尧承担了“信息中转”与“情绪锚点”的双重职能。他既要把世界观的关键信息用最少的句子交代清楚，又要在读者情绪低点出现，提供一次短暂而真实的对话。</p>
+  </div>
+  <div class="grid-3">
+    <article class="card">
+      <div class="num">01</div>
+      <h3>高频但克制的出场</h3>
+      <p>靳尧的出场次数在NPC序列中名列前茅，但每次登场都控制在数句对白之内。他不解释过多背景，也不主动发起长对话，而是把选择权留给读者。这种克制让“我在po文里当npc靳尧”成为一句被大量复述的定位式描述。</p>
+    </article>
+    <article class="card">
+      <div class="num">02</div>
+      <h3>台词密度极高的观感</h3>
+      <p>字数不多，但每一句都带着信息。靳尧的对白往往包含地点、时间与模糊的行动指向，读者在初读时只当作气氛描写，重读才发现那些短句本身就是伏笔。这也是他与一般路人NPC最大的差别。</p>
+    </article>
+    <article class="card">
+      <div class="num">03</div>
+      <h3>选择分支的枢纽</h3>
+      <p>几乎所有与靳尧相关的节点都连接着一个二选一。他的语气越平静，后续的分歧越大。很多读者在复盘时发现，剧情走向的差别不在主角的选择，而在是否听完了靳尧那句被忽略的提醒。</p>
+    </article>
+    <article class="card">
+      <div class="num">04</div>
+      <h3>外观符号的稳定性</h3>
+      <p>深色外套、手边常有一杯未喝完的饮品、说话时视线略微偏移——这些细节在多次出场里被反复使用，让读者在没有署名的段落也能迅速辨认出靳尧。稳定符号是NPC被记住的前提。</p>
+    </article>
+    <article class="card">
+      <div class="num">05</div>
+      <h3>与主角团的距离感</h3>
+      <p>靳尧始终维持着一种“知道但不介入”的距离。他不站队，不表态，却在关键处递出方向。这种距离感让他在《我在po文里当npc》的群像中显得格外特别，也让读者对他产生持续的好奇。</p>
+    </article>
+    <article class="card">
+      <div class="num">06</div>
+      <h3>被重新定义的身份</h3>
+      <p>初读时他只是场景装饰，二周目才发现他的位置本身就有含义。靳尧的身份不是靠台词揭示，而是靠他出现的时间点与消失的方式共同拼出。这是本专题最值得细读的部分。</p>
+    </article>
+  </div>
+</section>
+
+<section class="container" id="scenes">
+  <div class="section-head">
+    <div>
+      <div class="tag">Key Scenes</div>
+      <h2>靳尧名场面：可检索、可筛选的片段清单</h2>
+    </div>
+    <p>下方片段按类型标注，可输入关键词或点击标签筛选。每张卡片都支持点赞与收藏，状态会在本地实时保留，方便你标记自己想重读的段落。</p>
+  </div>
+
+  <div class="toolbar">
+    <input type="search" id="searchInput" placeholder="搜索片段：例如 天桥、雨夜、提醒、道具…" aria-label="搜索靳尧名场面片段">
+    <button class="chip on" data-filter="all">全部</button>
+    <button class="chip" data-filter="初见">初见</button>
+    <button class="chip" data-filter="转折">转折</button>
+    <button class="chip" data-filter="对白">对白</button>
+    <button class="chip" data-filter="消失">消失</button>
+    <span class="result-tip" id="resultTip">共 6 个片段</span>
+  </div>
+
+  <div class="grid-2" id="sceneGrid">
+    <article class="scene" data-cat="初见">
+      <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="靳尧首次出场时的城市天桥夜景，对应《我在po文里当npc》初见场景" loading="lazy" width="800" height="500">
+      <div class="scene-body">
+        <span class="badge">初见 · 天桥</span>
+        <h3>天桥上的第一次照面</h3>
+        <p>靳尧第一次出现时并没有被点名，只被描述为“靠着栏杆、把外套搭在手臂上的人”。他要说的内容其实只有一句提醒，但在读者第一次看到这段时，它更像背景噪音。等到后来回看，才知道那句话决定了后续三次选择的方向。</p>
+        <div class="scene-actions">
+          <button class="act like-btn" data-likes="128">♥ 点赞 <b>128</b></button>
+          <button class="act save-btn">☆ 收藏</button>
+          <button class="act share-btn" data-title="天桥上的第一次照面">↗ 分享提示</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" data-cat="对白">
+      <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="靳尧在雨夜便利店门口与主角对话的段落配图" loading="lazy" width="800" height="500">
+      <div class="scene-body">
+        <span class="badge">对白 · 雨夜</span>
+        <h3>便利店门口的六句对白</h3>
+        <p>这场对白因为字数少而被反复引用。靳尧用六个短句完成了从观察到提示再到退场的全过程，其中第三句关于时间的表述，直接对应后文一段被压缩的时间线。很多读者把这段当作理解整条暗线的入口。</p>
+        <div class="scene-actions">
+          <button class="act like-btn" data-likes="204">♥ 点赞 <b>204</b></button>
+          <button class="act save-btn">☆ 收藏</button>
+          <button class="act share-btn" data-title="便利店门口的六句对白">↗ 分享提示</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" data-cat="转折">
+      <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70" alt="靳尧交出关键道具的转折场景，窗边光线与桌面物件" loading="lazy" width="800" height="500">
+      <div class="scene-body">
+        <span class="badge">转折 · 道具</span>
+        <h3>递出去的那件旧物</h3>
+        <p>靳尧在整条故事线里只主动给出过一次实物。这件物品没有说明用途，也没有附带解释，只有一句“放你那儿，别弄丢了”。后续情节证明，它是理解人物关系的一条旁证，而不是单纯的剧情驱动器。</p>
+        <div class="scene-actions">
+          <button class="act like-btn" data-likes="176">♥ 点赞 <b>176</b></button>
+          <button class="act save-btn">☆ 收藏</button>
+          <button class="act share-btn" data-title="递出去的那件旧物">↗ 分享提示</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" data-cat="转折">
+      <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="清晨路灯下靳尧沉默的段落，对应《我在po文里当npc》转折节点" loading="lazy" width="800" height="500">
+      <div class="scene-body">
+        <span class="badge">转折 · 清晨</span>
+        <h3>没有对白的那一段</h3>
+        <p>靳尧在清晨出现，站了很久，什么也没说。这是全篇唯一一次他完全沉默的登场。叙述者只记录了光线、风向与远处的车声，读者却能从这个空白里读出他态度的变化。沉默在这里承担了台词的功能。</p>
+        <div class="scene-actions">
+          <button class="act like-btn" data-likes="149">♥ 点赞 <b>149</b></button>
+          <button class="act save-btn">☆ 收藏</button>
+          <button class="act share-btn" data-title="没有对白的那一段">↗ 分享提示</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" data-cat="消失">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="林间小路尽头靳尧消失的段落，树叶与远处光点" loading="lazy" width="800" height="500">
+      <div class="scene-body">
+        <span class="badge">消失 · 林道</span>
+        <h3>转身之后就没有回头</h3>
+        <p>靳尧最后一次被明确写到的场景，是一条几乎没有行人的林间小路。他转身的动作被写得很轻，轻到像一次普通的告别。此后再没有直接描写，只剩下其他人偶然提起的只言片语，拼接出那个尚未结束的结局。</p>
+        <div class="scene-actions">
+          <button class="act like-btn" data-likes="231">♥ 点赞 <b>231</b></button>
+          <button class="act save-btn">☆ 收藏</button>
+          <button class="act share-btn" data-title="转身之后就没有回头">↗ 分享提示</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="scene" data-cat="对白">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="靳尧在空旷广场上说出关键提醒的对白片段配图" loading="lazy" width="800" height="500">
+      <div class="scene-body">
+        <span class="badge">对白 · 广场</span>
+        <h3>被所有人当作空气的那句提醒</h3>
+        <p>在人群经过的广场上，靳尧对主角说了一句语气极轻的提醒。当时周围的声音太杂，主角没有听清，读者也没有留意。直到后半段情节回收，这句话才被重新提起，成为整段暗线最清楚的注脚。</p>
+        <div class="scene-actions">
+          <button class="act like-btn" data-likes="187">♥ 点赞 <b>187</b></button>
+          <button class="act save-btn">☆ 收藏</button>
+          <button class="act share-btn" data-title="被所有人当作空气的那句提醒">↗ 分享提示</button>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="empty-note" id="emptyNote">没有匹配的片段，换个关键词试试，例如“雨夜”“道具”“广场”。</div>
+</section>
+
+<section class="container" id="profile">
+  <div class="section-head">
+    <div>
+      <div class="tag">Profile</div>
+      <h2>靳尧角色档案：可核对的细节清单</h2>
+    </div>
+    <p>档案以可核对的条目呈现，便于读者自行比对。以下内容围绕《我在po文里当npc》中靳尧的文字描写整理，不添加剧情之外的解释。</p>
+  </div>
+
+  <div class="profile">
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="靳尧角色档案配图：侧身站立的人物剪影，语调与神态偏克制" loading="lazy" width="700" height="933">
+    <div>
+      <h3>身份与位置</h3>
+      <p>靳尧在故事结构上属于高频NPC，出场位置集中在路口、天桥、便利店门口一类的过渡空间。过渡空间的特点是：人物停留时间短、对话容易被环境音打断、读者注意力相对分散。靳尧的台词几乎都放在这样的环境里，这直接影响了他的台词被记忆的效率。</p>
+      <h3>语言风格</h3>
+      <p>他的句子普遍偏短，很少使用带有情绪的形容词，几乎不直接表达立场。即使在提示危险时，他也更倾向描述事实而不是给出结论。这种表达方式让他的每句话都带有一层余地，也为后续的重新解读留出了空间。</p>
+      <h3>行为习惯</h3>
+      <p>靳尧的手部动作描述很多，语言描述相对少。他习惯先观察再开口，说话时不直视对方，离开前会有一个轻微的停顿。这些动作在多次出场中重复出现，形成可识别的行为特征。</p>
+      <div class="stat-row">
+        <div class="stat"><b>6</b><span>本文整理名场面</span></div>
+        <div class="stat"><b>3</b><span>关键选择分支</span></div>
+        <div class="stat"><b>2</b><span>推荐阅读轮次</span></div>
+        <div class="stat"><b>1</b><span>明确实物道具</span></div>
+      </div>
+      <p>如果你只是第一次接触这个角色，建议按故事线顺序阅读；如果你已经读过一遍，可以直接跳到剧情解析，那里按信息密度重新组织了靳尧的线索。</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="timeline">
+  <div class="section-head">
+    <div>
+      <div class="tag">Timeline</div>
+      <h2>靳尧故事线：从出现到淡出的七个节点</h2>
+    </div>
+    <p>按叙述先后整理，节点之间不做价值判断，只标注信息类型，方便读者回溯时对齐原文。</p>
+  </div>
+  <ol class="timeline">
+    <li><b>节点一 · 场景中的背景人物</b><p>第一次出场以环境描写的方式进入，未被命名。此时靳尧只承担画面填充功能，读者对他的印象接近路人。</p></li>
+    <li><b>节点二 · 一次被忽略的提醒</b><p>他在对话中给出时间相关的暗示，主角没有回应，读者也没有标记。这条暗示在后文被回收，是整条暗线的起点。</p></li>
+    <li><b>节点三 · 雨夜对白的六句话</b><p>篇幅短但信息密集，靳尧完成了观察、提示与退场的三步动作用。这场对白是多数读者记住他的第一个场景。</p></li>
+    <li><b>节点四 · 交出旧物</b><p>全篇唯一一次实物交接。物件本身没有说明，但后续的提及方式让它成为理解人物关系的重要旁证。</p></li>
+    <li><b>节点五 · 沉默的清晨</b><p>他出现但未开口。叙述者用光线与环境声填补空白，读者从这段空白里读出态度变化。</p></li>
+    <li><b>节点六 · 广场上那句话</b><p>在嘈杂环境中说出关键提醒，被当场忽略，直到情节回收时才被重新理解。这是全篇信息落差最大的一点。</p></li>
+    <li><b>节点七 · 林道转身</b><p>最后一次直接描写。转身动作写得轻描淡写，此后再没有直接叙述，剩余的线索由其他人的只言片语补齐。</p></li>
+  </ol>
+</section>
+
+<section class="container" id="notes">
+  <div class="section-head">
+    <div>
+      <div class="tag">Reading Notes</div>
+      <h2>剧情解析：为什么“我在po文里当npc靳尧”值得重读</h2>
+    </div>
+    <p>这一节按阅读体验组织，讲的是重读时能发现的东西，而不是对人物做定性评价。</p>
+  </div>
+  <div class="grid-2">
+    <article class="card">
+      <h3>信息的中转设计</h3>
+      <p>在《我在po文里当npc》的叙述结构中，大量世界观信息并不通过主角独白交代，而是借由靳尧这类NPC的短句传递。这样做的好处是叙述不被打断，坏处是信息容易被读者漏掉。靳尧的设计恰好卡在这两者之间：信息足够关键，表达又足够轻，于是形成了重读时的重要落差。</p>
+      <p>很多读者在第一次读完之后的共同感受是“好像错过了一点什么”，这并不是错觉，而是文本刻意留出的信息间隙。靳尧每出现一次，就在叙述的连续性上开一个极小的口子，这些口子累积起来，构成了理解整条暗线的前提。</p>
+    </article>
+    <article class="card">
+      <h3>台词节奏决定记忆点</h3>
+      <p>靳尧的台词普遍带有节奏上的停顿感。他会先说一句观察，再说一句判断，最后用一个动作结束对话。三个部分之间没有连接词，读起来像被切开的短段落。这种节奏在初读时容易被当作环境描写的格式变化，重读时才发现它是刻意安排的提示结构。</p>
+      <p>与之相对，主角团的对白更连贯、更长，情绪也更外露。两种节奏交替出现，靳尧的对白因此显得格外安静，反而更容易在读者的记忆里留下位置。</p>
+    </article>
+    <article class="card">
+      <h3>选择分支的可见性</h3>
+      <p>与靳尧相关的三个关键节点都带有明显的选择余地，但文本并不标注“这是一个选择”。读者只有在事后复盘时，才会意识到当时存在另一条路径。这种隐藏式分支设计让NPC从装饰变成枢纽，也让“靳尧”这个名字在读者讨论中长期保持热度。</p>
+      <p>值得注意的是，三个分支最终都收束到同一个方向上，差别只在过程中的细节与情绪浓度。这种收束方式让故事保持稳定，同时也保留了重读的动机。</p>
+    </article>
+    <article class="card">
+      <h3>消失方式同样是一种叙述</h3>
+      <p>靳尧的退场不是戏剧性的告别，而是一次普通的转身。文本没有解释原因，也没有给出后续。这种处理方式在NPC写作中并不常见，因为读者通常会要求一个明确的答案。恰恰是这种不解释，让靳尧在整条故事线结束后仍然保有存在感。</p>
+      <p>读者能拿到的最多只是其他人的零星提及，而这些提及之间互不吻合。碎片化的后续说明，比完整交代更能维持人物在读者心中的轮廓。</p>
+    </article>
+    <article class="card">
+      <h3>外观符号与场景的配合</h3>
+      <p>靳尧的出场几乎都在光线偏暗、人流较少、空间呈线性的地方。天桥、林道、便利店门口都属于这一类型。场景本身带有过渡性质，人物在其中停留时间越短，反而越有一种被记住的可能。文本反复使用这种配合，形成了稳定的阅读预期。</p>
+      <p>当读者看到类似场景时，自然会期待靳尧出现。这种预期本身就是角色存在感的一部分，也解释了为什么很多读者会在他没有出场的段落里，主动去寻找他的痕迹。</p>
+    </article>
+    <article class="card">
+      <h3>怎样算读懂了靳尧</h3>
+      <p>比较实用的判断方式是：如果把靳尧所有台词按顺序单独排出来，能否大致还原出他对主线的影响路径。答案是能够，而且路径相当清晰，只是这些句子在原本的语境里被切得很碎。</p>
+      <p>当读者能够把这些碎片重新串起来时，靳尧作为NPC的价值也就体现出来了。他并不需要长篇介绍，也不需要额外解释，只要在正确的位置出现，把该说的话说得足够轻，剩下的部分会由读者的第二次阅读补完。</p>
+    </article>
+  </div>
+</section>
+
+<section class="container" id="faq">
+  <div class="section-head">
+    <div>
+      <div class="tag">FAQ</div>
+      <h2>关于靳尧的常见问答</h2>
+    </div>
+    <p>点击问题即可展开答案，适合初次了解该角色的读者快速抓取要点。</p>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" type="button">靳尧在《我在po文里当npc》里是什么身份？<span class="arrow">+</span></button>
+      <div class="faq-a"><p>靳尧是贯穿主线的高频NPC，表面承担引导与提示功能，实际同时负责世界观信息的补全。他出现的位置通常在过渡空间，台词短而关键，读者第一遍读到时容易忽略，第二遍才看出线索。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">为什么靳尧被称为最有存在感的NPC？<span class="arrow">+</span></button>
+      <div class="faq-a"><p>因为他的出场时机、台词节奏与选择分支设计高度吻合，几乎每次出现都对应一个读者可以选择的方向。虽然没有长篇描写，但他的短句在后期被反复回收，形成了很强的事后记忆。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">第一次阅读需要按顺序看名场面吗？<span class="arrow">+</span></button>
+      <div class="faq-a"><p>建议先按故事线顺序阅读一次，再回到本文的名场面清单逐条重读。这样能更清楚地看到信息落差发生的位置，也能理解为什么广场那段对白会被这么多人反复提起。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">靳尧交出的那件旧物有什么意义？<span class="arrow">+</span></button>
+      <div class="faq-a"><p>物件本身在文本里没有附带说明，作用主要体现在后续被提及的方式上。它更像人物关系的一条旁证，而不是推动情节的道具，因此重读时的观察价值高于初读时的剧情价值。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button">靳尧最后的沉默应该怎么理解？<span class="arrow">+</span></button>
+      <div class="faq-a"><p>文本只记录了光线、风向与远处的声音，没有给出解释。这种留白让读者自行判断他的态度。可以确定的是，这段沉默在结构上对应前文的某次提醒，因此被视为态度变化的标记。</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>我在po文里当npc靳尧</h4>
+      <p style="color:#a7aecb;font-size:.92rem">专注整理靳尧这个NPC的角色设定、出场节点与剧情线索，内容以文本细读为主，适合重读前快速回顾。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#intro">角色概览</a></li>
+        <li><a href="#scenes">名场面清单</a></li>
+        <li><a href="#profile">角色档案</a></li>
+        <li><a href="#timeline">故事线节点</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>延伸阅读</h4>
+      <ul>
+        <li><a href="#notes">剧情解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到页首</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 我在po文里当npc靳尧 · 角色专题整理 · 内容围绕NPC靳尧的设定与剧情线索展开
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">分享这段靳尧名场面</h3>
+    <p id="modalBody">已为你准备好这段靳尧片段的分享提示，可复制页面链接发送给同好。</p>
+    <textarea id="modalText" aria-label="分享内容"></textarea>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '导航 ▴' : '导航 ▾';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '导航 ▾';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var scenes = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .scene'));
+  var resultTip = document.getElementById('resultTip');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    scenes.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchText = (q === '' || text.indexOf(q) !== -1);
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultTip.textContent = '共 ' + shown + ' 个片段';
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var num = btn.querySelector('b');
+      var cur = parseInt(num.textContent, 10) || base;
+      num.textContent = liked ? cur + 1 : Math.max(base, cur - 1);
+      showToast(liked ? '已为这段靳尧名场面点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可稍后回来翻看' : '已取消收藏');
+    });
+  });
+
+  /* 分享弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title){
+    modalTitle.textContent = '分享：' + title;
+    modalText.value = '我在po文里当npc靳尧 · ' + title + '\n' + location.href;
+    modalMask.classList.add('show');
+    modalText.focus();
+    modalText.select();
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.getAttribute('data-title') || '靳尧名场面');
+    });
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['intro','scenes','profile','timeline','notes','faq'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-55% 0px -40% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
